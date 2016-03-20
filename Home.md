@@ -1,1 +1,3 @@
-Welcome to the receipt_python_mongodb wiki!
+# Welcome to the receipt_python_mongodb wiki!
+
+The application will provide functions to add, search, edit, and delete receipts in a user-based database. The main language used for the backend of the application will be Python, and various frameworks. MongoDB will be used as the main database. Front-end will be provided by HTML and CSS. SASS(Syntactically Awesome StyleSheets) will be used for the CSS of the application.
