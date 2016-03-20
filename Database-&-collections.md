@@ -18,6 +18,7 @@ MongoDB is used as the main database solution for this application. MongoDB stor
 * _id
 * typeName
 * typeDesc
+
 ### `users`
 * _id
 * username
